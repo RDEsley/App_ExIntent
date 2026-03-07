@@ -92,7 +92,7 @@ App_ExIntent/
 
 ## 📸 Preview
 
-> 📱 Clone do WhatsApp com interface nativa Android — telas de Conversas, Contatos e Chamadas.
+> 📱 Indisponível no momento.
 
 ---
 

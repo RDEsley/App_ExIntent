@@ -1,20 +1,52 @@
-# App ExIntent
+# 📲 App_ExIntent
 
-Projeto Android que demonstra o uso de **Intents** para comunicação entre Activities.
+Um projeto Android nativo desenvolvido para demonstrar o uso prático de **Intents** na comunicação entre diferentes Activities. O foco do projeto é exemplificar como transferir dados e gerenciar o fluxo de navegação dentro do ecossistema Android.
 
-## 🚀 Tecnologias Utilizadas
-- Java
-- Android Studio
+---
 
-## 📦 Como Executar o Projeto
-1. Clone o repositório:
+## ✨ Recursos
+
+* **Comunicação entre Activities:** Implementação de Intents para troca de informações.
+* **Navegação Fluida:** Gerenciamento de pilhas de Activities.
+* **Passagem de Parâmetros:** Uso de `extras` para envio de dados entre componentes.
+
+## 🛠️ Tecnologias Utilizadas
+
+* **Linguagem:** Java (100%).
+* **IDE:** Android Studio.
+* **Build System:** Gradle.
+* **Versionamento:** Git e GitHub.
+
+## 🚀 Como Executar o Projeto
+
+### Pré-requisitos
+* Android Studio (versão recente).
+* SDK do Android configurado.
+* Emulador ou dispositivo físico Android.
+
+### Passo a Passo
+
+1. **Clone o repositório:**
    git clone https://github.com/RDEsley/App_ExIntent.git
 
-2. Abra o projeto no **Android Studio**
-3. Compile e execute em um emulador ou dispositivo físico
+2. **Abra o projeto:**
+   Inicie o Android Studio e selecione a pasta do projeto clonado.
 
-## 📝 Licença
-Este projeto está sob a licença **MIT**. Consulte o arquivo LICENSE para mais detalhes.
+3. **Sincronização:**
+   Aguarde a conclusão do "Gradle Sync" para que todas as dependências sejam carregadas.
 
-## 📩 Contato
-📧 [richardesleyso@gamil.com](richardesleyso@gamil.co) | 🌎 [LinkedIn](www.linkedin.com/in/richardesley) | 💻 [Github](https://github.com/RDEsley)
+4. **Execução:**
+   Selecione o seu dispositivo/emulador e clique no botão 'Run' (ícone de play).
+
+---
+
+## 👨‍💻 Desenvolvedor
+
+**Richard Esley Silva Oliveira**
+
+* **Portfólio Profissional:** https://certificates-richard-oliveira.vercel.app
+* **GitHub:** https://github.com/RDEsley
+* **LinkedIn:** [richardesley](https://www.linkedin.com/in/richardesley/)
+
+---
+Este projeto está sob a licença MIT.

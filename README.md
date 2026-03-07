@@ -92,10 +92,7 @@ App_ExIntent/
 
 ## 📸 Preview
 
-*(Adicione aqui prints do aplicativo rodando — telas: MainActivity, SecondActivity, passagem de parâmetros)*
-
-- Tela inicial com botão para navegar para a segunda Activity  
-- Segunda Activity exibindo os dados recebidos via Intent Extras
+> 📱 Clone do WhatsApp com interface nativa Android — telas de Conversas, Contatos e Chamadas.
 
 ---
 

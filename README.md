@@ -17,6 +17,12 @@
 
 ---
 
+> ![Estudo](https://img.shields.io/badge/📚-Projeto%20de%20Estudo-8957e5?style=for-the-badge)
+>
+> Feito no curso de desenvolvimento Android da DIO para praticar Intents explícitas e implícitas. Não é um produto em produção: o objetivo é registrar o aprendizado.
+
+---
+
 ## 📌 Sobre o Projeto
 
 O **App_ExIntent** é um projeto Android nativo (Java) criado para demonstrar o funcionamento das **Intents**, o mecanismo padrão do Android para comunicação entre componentes. O foco está em mostrar como **Activities trocam dados** e como gerenciar a navegação e a pilha de Activities de forma correta.
@@ -90,10 +96,6 @@ App_ExIntent/
 
 ---
 
-## 📸 Preview
-
-> 📱 Indisponível no momento.
-
 ---
 
 ## 📚 Aprendizados
@@ -111,28 +113,15 @@ Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) par
 
 ---
 
-## 👨‍💻 Desenvolvedor
-
 <div align="center">
 
-<img src="https://github.com/RDEsley.png" width="100" style="border-radius:50%" alt="Richard Esley"/>
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
 
-**Richard Esley**
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
 
-*Desenvolvedor Android | Apaixonado por tecnologia e boas interfaces*
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-25D366?style=for-the-badge&logo=vercel&logoColor=white)](https://certificates-richard-oliveira.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RDEsley)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richardesley/)
-
-</div>
-
----
-
-<div align="center">
-
-⭐ **Se este projeto te ajudou, deixe uma estrela!** ⭐
-
-*Feito com 💚 e muito código Java*
+<sub>Feito em Brasília, DF</sub>
 
 </div>
